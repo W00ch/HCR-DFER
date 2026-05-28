@@ -1,9 +1,5 @@
 # HCR-DFER
 
-This repository is being prepared for the paper:
-
-**Action-Unit-Diagnostic Confidence-Aware Hierarchical Routing for Low-Confidence Self-Correction in Dynamic Facial Expression Recognition**
-
 The codebase, experiment scripts, and documentation are currently being organized. The cleaned implementation will be uploaded after internal cleanup and verification.
 
 ## Current Status
@@ -18,8 +14,6 @@ The codebase, experiment scripts, and documentation are currently being organize
 
 - Model implementation.
 - Training and evaluation scripts.
-- DFEW five-fold protocol configuration.
-- Target-domain analysis scripts for MAFW and AFEW.
 - Diagnostic visualization scripts.
 - Experiment logs and result tables needed for reproduction.
 
